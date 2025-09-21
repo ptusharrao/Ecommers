@@ -1,0 +1,49 @@
+2025-09-21T10:16:59.154+05:30  INFO 14860 --- [main] com.demo.UnitTestingApplication          : Starting UnitTestingApplication using Java 17.0.10 with PID 14860 (C:\kafkaMicroservice\UnitTesting\target\classes started by Tushar in C:\kafkaMicroservice\UnitTesting)
+2025-09-21T10:16:59.163+05:30  INFO 14860 --- [main] com.demo.UnitTestingApplication          : No active profile set, falling back to 1 default profile: "default"
+2025-09-21T10:17:01.060+05:30  INFO 14860 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-21T10:17:01.281+05:30  INFO 14860 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 172 ms. Found 3 JPA repository interfaces.
+2025-09-21T10:17:02.631+05:30  INFO 14860 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-21T10:17:02.676+05:30  INFO 14860 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-21T10:17:02.677+05:30  INFO 14860 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-09-21T10:17:02.819+05:30  INFO 14860 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-21T10:17:02.820+05:30  INFO 14860 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3505 ms
+2025-09-21T10:17:03.235+05:30  INFO 14860 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-21T10:17:03.402+05:30  INFO 14860 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-21T10:17:03.525+05:30  INFO 14860 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-21T10:17:04.306+05:30  INFO 14860 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-21T10:17:04.383+05:30  INFO 14860 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-21T10:17:05.277+05:30  INFO 14860 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@13908f9c
+2025-09-21T10:17:05.280+05:30  INFO 14860 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-21T10:17:05.379+05:30  WARN 14860 --- [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-21T10:17:05.455+05:30  INFO 14860 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.32
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-21T10:17:07.707+05:30  INFO 14860 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-21T10:17:07.862+05:30  INFO 14860 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-21T10:17:08.561+05:30  WARN 14860 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-21T10:17:09.324+05:30  INFO 14860 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-21T10:17:09.353+05:30  INFO 14860 --- [main] com.demo.UnitTestingApplication          : Started UnitTestingApplication in 11.366 seconds (process running for 12.224)
+2025-09-21T10:18:44.906+05:30  INFO 14860 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-21T10:18:44.907+05:30  INFO 14860 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-21T10:18:44.910+05:30  INFO 14860 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-09-21T10:18:45.202+05:30  INFO 14860 --- [http-nio-8080-exec-2] com.demo.Controller.OrderController      : order recieved request customerId : 3
+2025-09-21T10:18:45.203+05:30  INFO 14860 --- [http-nio-8080-exec-2] com.demo.Controller.OrderController      : start placing the order for customer:3
+2025-09-21T10:18:45.371+05:30 ERROR 14860 --- [http-nio-8080-exec-2] com.demo.Controller.OrderController      : cusotmer not found: 3
+2025-09-21T10:18:45.372+05:30 ERROR 14860 --- [http-nio-8080-exec-2] com.demo.Controller.OrderController      : error while placing the orderId: customer not found
+2025-09-21T10:19:24.872+05:30  INFO 14860 --- [http-nio-8080-exec-4] com.demo.Controller.OrderController      : order recieved request customerId : 1
+2025-09-21T10:19:24.873+05:30  INFO 14860 --- [http-nio-8080-exec-4] com.demo.Controller.OrderController      : start placing the order for customer:1
+2025-09-21T10:19:24.997+05:30  INFO 14860 --- [http-nio-8080-exec-4] com.demo.Controller.OrderController      : status update for product
+2025-09-21T10:19:25.224+05:30  INFO 14860 --- [http-nio-8080-exec-4] com.demo.Controller.OrderController      : order save with order Id:52
+2025-09-21T10:19:25.225+05:30  INFO 14860 --- [http-nio-8080-exec-4] com.demo.Controller.OrderController      : order processing completed  for order iD: 52
+2025-09-21T10:19:25.226+05:30  INFO 14860 --- [http-nio-8080-exec-4] com.demo.Controller.OrderController      : order place succesfully with order Id: 52
+2025-09-21T10:20:20.974+05:30  INFO 14860 --- [http-nio-8080-exec-5] com.demo.Controller.OrderController      : order recieved request customerId : 2
+2025-09-21T10:20:20.975+05:30  INFO 14860 --- [http-nio-8080-exec-5] com.demo.Controller.OrderController      : start placing the order for customer:2
+2025-09-21T10:20:21.003+05:30  INFO 14860 --- [http-nio-8080-exec-5] com.demo.Controller.OrderController      : status update for product
+2025-09-21T10:20:21.017+05:30  INFO 14860 --- [http-nio-8080-exec-5] com.demo.Controller.OrderController      : order save with order Id:53
+2025-09-21T10:20:21.018+05:30  INFO 14860 --- [http-nio-8080-exec-5] com.demo.Controller.OrderController      : order processing completed  for order iD: 53
+2025-09-21T10:20:21.018+05:30  INFO 14860 --- [http-nio-8080-exec-5] com.demo.Controller.OrderController      : order place succesfully with order Id: 53
